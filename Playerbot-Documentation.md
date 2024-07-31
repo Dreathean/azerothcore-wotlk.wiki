@@ -214,19 +214,19 @@ go through a dungeon portal | follow into the dungeon
 
 your action | bot reaction
 :---|:---
--- | --
 playerbot rndbot reset | clears acore_playerbots.playerbots_random_bots table (seems to contain events) and requires server restart after
-playerbot rndbot stats | prints bot stats (numbers of bots per level, per class, etc)
+playerbot rndbot stats | prints rndbot stats (numbers of rndbots per level, per class, etc)
 playerbot rndbot reload | reloads playerbots.conf
 playerbot rndbot update | triggers a "full tick" (call to RandomPlayerbotMgr::UpdateAIInternal())
-playerbot rndbot init | re-rolls the bots (useful when you've modified settings like min/max level, the spec probabilities, etc)
-playerbot rndbot clear | reset bots back to starting level (1/55)
-playerbot rndbot levelup | level up all bots by 1
-playerbot rndbot refresh | a reset function of sorts (revives bots if dead, botAI->Reset(), rerolls gear, level stays the same though)
-playerbot rndbot teleport | teleport all bots to appropriate area for level
-playerbot rndbot revive | (has a bug where it doubles num of bots) revive bot, refresh, and teleport (as in the same as 2 commands above)
-playerbot rndbot grind | (crashes server) teleport bot only if needed (I think thats the intention behind it)
-playerbot rndbot change_strategy | supposed to re-roll whether bots are grinding or RPG'ing (based on AiPlayerbot.RandomBotRpgChance setting)
+playerbot rndbot init | re-rolls the rndbots (useful when you've modified settings like min/max level, the spec probabilities, etc)
+playerbot rndbot clear | reset bots back to starting level (55 for Deathknight)
+playerbot rndbot levelup | level up all rndbots by 1
+playerbot rndbot refresh |  revives rndbots if dead, uses botAI->Reset(), rerolls gear, while keeping the same level
+playerbot rndbot teleport | teleports all bots to appropriate area for level
+playerbot rndbot revive | (BUGGED: will double number of rndbots) revive rndbot, refresh, and teleport (combo of "refresh" and "teleport")
+playerbot rndbot grind | (BUGGED: crashes server) teleport rndbot only if needed (needs more testing)
+playerbot rndbot change_strategy | re-roll whether bots are grinding or RPG'ing (based on AiPlayerbot.RandomBotRpgChance setting)
+
 
 
 Special thanks to Whipowill for creating the original Playerbots Operators Manual https://github.com/whipowill/wow-addon-playerbots/blob/master/MANUAL.md, fuzz1111 for contributing many confirmed active commands, and Ky for testing many old and new commands.
