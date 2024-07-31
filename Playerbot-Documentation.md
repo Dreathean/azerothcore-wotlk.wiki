@@ -14,7 +14,7 @@ command | action
 ``reset botAI`` | reset bot settings
 ``.playerbots bot init=rare name1,name2,name3`` | respawn bot at your level with talents & rare gear (gearing currently bugged, recommend autogear instead)
 
-## Primary Party Commands
+## Party/Raid General Commands
 
 command | action
 :---|:---
@@ -24,7 +24,17 @@ command | action
 ``leave`` | leave party
 ``attack`` | attack selected target
 ``follow`` | run toward player (/w for individual or /p or /r for party/raid)
-``flee`` | run toward player (/w for individual or /p or /r for party/raid)
+``flee`` | run toward player ignoring everything else (/w for individual or /p or /r for party/raid)
+``stay`` | stay in place
+``runaway`` | kite mob
+``grind`` | attack anything
+``rtsc`` | similar to the position/go commands, but adds spell to your spell book which can be used to set the positions. For now it is recommend to use "position"/"go" instead as they work more reliably
+
+
+
+<!--EndFragment-->
+</body>
+</html>
 
 ## Strategies
 
@@ -66,23 +76,23 @@ strategy | description
 strategy | description
 :---|:---
 
+
+### Raid-Specific Strategies
+
+strategy | description
+:---|:---
+naxx | enable naxx strats - can type in chat as shorthand for "co +naxx nc +naxx" (Note: only some bosses currently coded for at this stage)
+bwl | enable bwl strats - can type in chat as shorthand for "co +bwl nc +bwl" (currently grants Onyxia Scale Cloak buff to all bots and enables automatic disabling of suppression devices)
+
+
+
+
 ### Defaults
 
 - Tank classes default w/ ``tank aoe``
 - Non-tank classes default w/ ``attack weak``
 - Strategies that are incompatible, such as ``stay`` and ``follow``, are ignored
 
-## Movement
-
-I think these commands can be used indepedently or as of ``co`` and ``nc`` strategies:
-
-command | action
-:---|:---
-``grind`` | attack anything
-``follow`` | follow master
-``stay`` | stay in place
-``flee`` | flee with master (ignore everything else)
-``runaway`` | kite mob
 
 ## Loot
 
