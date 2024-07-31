@@ -1,6 +1,4 @@
-# Operator's Manual
-
-The bots are programmed to respond to chat commands.  The game addon is designed to make issuing those chat commands easier for the player, and though the desire is to make the addon a comprehensive solution, you may still have need for manual chat commands as you play.
+The bots are programmed to respond to chat commands.  The Unbot addon is designed to handle most of the common chat commands for the player, and but you may still have need for manual chat commands as you play.
 
 ## Party
 
