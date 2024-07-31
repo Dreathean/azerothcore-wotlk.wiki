@@ -31,11 +31,6 @@ command | action
 ``rtsc`` | similar to the position/go commands, but adds spell to your spell book which can be used to set the positions. For now it is recommend to use "position"/"go" instead as they work more reliably
 
 
-
-<!--EndFragment-->
-</body>
-</html>
-
 ## Strategies
 
 The bots are programmed to respond to triggers by listing possible actions and choosing one based on a strategy. Bots use two categories of strategies: combat and non-combat.  You can add, subtract, or toggle strategies using the combat and non-combat prefixes in your commands:
