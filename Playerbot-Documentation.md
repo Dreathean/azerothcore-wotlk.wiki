@@ -10,7 +10,7 @@ command | action
 ``.playerbots bot remove *`` | logout all altbots
 ``maintenance`` | enable altbot to learn all available spells and skills, supplement consumables, enchant gear, and repair. Can also be used on rndbots, but they automatically do this. Whisper for an individual bot or use /p or /r to simultaneously target multiple bots.
 ``autogear`` | automatically gear your altbot, with quality based on your .conf settings AutoGearQualityLimit and AutoGearScoreLimit. Can also be used on rndbots, but they automatically do this upon level up.
-``talent spec <spec> pve`` | force altbot (or rndbot) to change their talents to the chosen spec, see the .conf for list of spec shortnames. At this time it is highly advised to also use “reset botAI” after using this command.
+``talent spec [spec] pve`` | force altbot (or rndbot) to change their talents to the chosen spec, see the .conf for list of spec shortnames. At this time it is highly advised to also use “reset botAI” after using this command.
 ``reset botAI`` | reset bot settings
 ``.playerbots bot init=rare name1,name2,name3`` | respawn bot at your level with talents & rare gear (gearing currently bugged, recommend autogear instead)
 
@@ -209,6 +209,24 @@ invite to a party/raid | accept the invitation
 start raid ready check | tell his ready status
 mount/unmount | mount/unmount as well
 go through a dungeon portal | follow into the dungeon
+
+## Rndbot Console Commands
+
+your action | bot reaction
+:---|:---
+-- | --
+playerbot rndbot reset | clears acore_playerbots.playerbots_random_bots table (seems to contain events) and requires server restart after
+playerbot rndbot stats | prints bot stats (numbers of bots per level, per class, etc)
+playerbot rndbot reload | reloads playerbots.conf
+playerbot rndbot update | triggers a "full tick" (call to RandomPlayerbotMgr::UpdateAIInternal())
+playerbot rndbot init | re-rolls the bots (useful when you've modified settings like min/max level, the spec probabilities, etc)
+playerbot rndbot clear | reset bots back to starting level (1/55)
+playerbot rndbot levelup | level up all bots by 1
+playerbot rndbot refresh | a reset function of sorts (revives bots if dead, botAI->Reset(), rerolls gear, level stays the same though)
+playerbot rndbot teleport | teleport all bots to appropriate area for level
+playerbot rndbot revive | (has a bug where it doubles num of bots) revive bot, refresh, and teleport (as in the same as 2 commands above)
+playerbot rndbot grind | (crashes server) teleport bot only if needed (I think thats the intention behind it)
+playerbot rndbot change_strategy | supposed to re-roll whether bots are grinding or RPG'ing (based on AiPlayerbot.RandomBotRpgChance setting)
 
 
 Special thanks to Whipowill for creating the original Playerbots Operators Manual https://github.com/whipowill/wow-addon-playerbots/blob/master/MANUAL.md, fuzz1111 for contributing many confirmed active commands, and Ky for testing many old and new commands.
