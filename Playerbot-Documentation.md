@@ -12,6 +12,13 @@ command | action
 ``autogear`` | automatically gear your altbot, with quality based on your .conf settings AutoGearQualityLimit and AutoGearScoreLimit. Can also be used on rndbots, but they automatically do this upon level up.
 ``.playerbots bot init=rare name1,name2,name3`` | respawn bot at your level with talents & rare gear (gear currently buggy, recommend autogear instead)
 
+## Primary Party Commands
+
+``summon`` | summon bot to you (see .conf for different options to configure this command)
+``release`` | release spirit when dead
+``revive`` | revive when near a spirit healer
+``leave`` | leave party
+
 ## Behavior
 
 The bots are programmed to respond to triggers by listing possible actions and choosing one based on a strategy:
@@ -135,15 +142,16 @@ command | action
 :---|:---
 ``los`` | enlist game objects, items, creatures and npcs bot can see
 ``stats`` | show stat summary (inventory, gold, xp, etc.)
-``leave`` | leave party
 ``trainer`` | show what bot can learn from the selected trainer
 ``trainer learn`` | learn from the selected trainer
 ``spells`` | show bot's spells
 ``cast [spell]`` | cast the spell
 ``home`` | set home at the selected innkeeper
-``summon`` | summon bot at the inn
-``release`` | release spirit when dead
-``revive`` | revive when near a spirit healer
+``playerbot bot initself`` | CAREFUL WITH THIS - re-rolls YOUR character
+``playerbot bot list`` | lists your non random bots (and your other characters you can add as bots if you have that enabled, but I'd be very careful if you do that as you can then re-roll your other charactes using the init command)
+``playerbot bot tweak`` | sets the tweakvalue (seems to be related to a config value that's no longer present and the variable it changes doesn't seem to actually do anything anymore)
+``playerbot bot self`` | make yourself into a bot, you have to logout to turn this off, dont run it twice without doing so (it wont toggle it back off like its supposed to, it actually seems to apply multiple AI's onto yourself all fighting to do different things, sounds fun until it crashes the server)
+``playerbot bot lookup`` | doesn't do anything but print out a useless usage message (which says you're supposed to give it a class parameter but doing so doesn't change anything because the function called is literally *just* the usage message there's no functionality there)
 
 ## Overrides
 
