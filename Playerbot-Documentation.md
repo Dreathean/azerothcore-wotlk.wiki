@@ -4,10 +4,10 @@ Playerbots are programmed to respond to chat commands. The Unbot addon is design
 
 command | action
 :---|:---
-``.playerbots bot add name1,name2,name3`` | login alts
-``.playerbots bot remove name1,name2,name3`` | logout alts
-``.playerbots bot add *`` |  login all alts
-``.playerbots bot remove *`` | logout all alts
+``.playerbots bot add name1,name2,name3`` | login altbots. You can login an entire account at once by using the account name instead of character name if they are in your guild, given you have the corresponding config settings set to 1.
+``.playerbots bot remove name1,name2,name3`` | logout altbots
+``.playerbots bot add *`` |  login all altbots
+``.playerbots bot remove *`` | logout all altbots
 ``maintenance`` | enable altbot to learn all available spells and skills, supplement consumables, enchant gear, and repair. Can also be used on rndbots, but they automatically do this. Whisper for an individual bot or use /p or /r to simultaneously target multiple bots.
 ``autogear`` | automatically gear your altbot, with quality based on your .conf settings AutoGearQualityLimit and AutoGearScoreLimit. Can also be used on rndbots, but they automatically do this upon level up.
 ``talent spec <spec> pve`` | force altbot (or rndbot) to change their talents to the chosen spec, see the .conf for list of spec shortnames. At this time it is highly advised to also use “reset botAI” after using this command.
