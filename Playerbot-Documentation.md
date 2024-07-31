@@ -14,20 +14,19 @@ command | action
 
 ## Primary Party Commands
 
+command | action
+:---|:---
 ``summon`` | summon bot to you (see .conf for different options to configure this command)
 ``release`` | release spirit when dead
 ``revive`` | revive when near a spirit healer
 ``leave`` | leave party
+``attack`` | attack selected target
+``follow`` | run toward player (/w for individual or /p or /r for party/raid)
+``flee`` | run toward player (/w for individual or /p or /r for party/raid)
 
-## Behavior
+## Strategies
 
-The bots are programmed to respond to triggers by listing possible actions and choosing one based on a strategy:
-
-- triggers - what is happening
-- actions - what can the bot do
-- strategy - what is the best action
-
-Strategies can be combined, so they merge their effects to produce desired choices.  Bots use two categories of strategies: combat and non-combat.  You can add, subtract, or toggle strategies using the combat and non-combat prefixes in your commands:
+The bots are programmed to respond to triggers by listing possible actions and choosing one based on a strategy. Bots use two categories of strategies: combat and non-combat.  You can add, subtract, or toggle strategies using the combat and non-combat prefixes in your commands:
 
 ```
 co +strategy1,-strategy2,~strategy3
