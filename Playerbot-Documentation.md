@@ -131,7 +131,8 @@ command | action
 ``talk`` | talk to the selected npc (to complete a quest)
 ``u [game object]`` | use game object (use los command to obtain the game object link)
 
-## Misc
+
+## Miscellaneous Commands
 
 command | action
 :---|:---
@@ -143,10 +144,11 @@ command | action
 ``cast [spell]`` | cast the spell
 ``home`` | set home at the selected innkeeper
 ``playerbot bot initself`` | CAREFUL WITH THIS - re-rolls YOUR character
-``playerbot bot list`` | lists your non random bots (and your other characters you can add as bots if you have that enabled, but I'd be very careful if you do that as you can then re-roll your other charactes using the init command)
+``playerbot bot list`` | lists your altbots (and your other characters you can add as bots if you have that enabled, but I'd be very careful if you do that as you can then re-roll your other characters using the init command)
 ``playerbot bot tweak`` | sets the tweakvalue (seems to be related to a config value that's no longer present and the variable it changes doesn't seem to actually do anything anymore)
 ``playerbot bot self`` | make yourself into a bot, you have to logout to turn this off, dont run it twice without doing so (it wont toggle it back off like its supposed to, it actually seems to apply multiple AI's onto yourself all fighting to do different things, sounds fun until it crashes the server)
 ``playerbot bot lookup`` | doesn't do anything but print out a useless usage message (which says you're supposed to give it a class parameter but doing so doesn't change anything because the function called is literally *just* the usage message there's no functionality there)
+
 
 ## Overrides
 
@@ -210,22 +212,23 @@ start raid ready check | tell his ready status
 mount/unmount | mount/unmount as well
 go through a dungeon portal | follow into the dungeon
 
+
 ## Rndbot Console Commands
 
 your action | bot reaction
 :---|:---
-playerbot rndbot reset | clears acore_playerbots.playerbots_random_bots table (seems to contain events) and requires server restart after
-playerbot rndbot stats | prints rndbot stats (numbers of rndbots per level, per class, etc)
-playerbot rndbot reload | reloads playerbots.conf
-playerbot rndbot update | triggers a "full tick" (call to RandomPlayerbotMgr::UpdateAIInternal())
-playerbot rndbot init | re-rolls the rndbots (useful when you've modified settings like min/max level, the spec probabilities, etc)
-playerbot rndbot clear | reset bots back to starting level (55 for Deathknight)
-playerbot rndbot levelup | level up all rndbots by 1
-playerbot rndbot refresh |  revives rndbots if dead, uses botAI->Reset(), rerolls gear, while keeping the same level
-playerbot rndbot teleport | teleports all bots to appropriate area for level
-playerbot rndbot revive | (BUGGED: will double number of rndbots) revive rndbot, refresh, and teleport (combo of "refresh" and "teleport")
-playerbot rndbot grind | (BUGGED: crashes server) teleport rndbot only if needed (needs more testing)
-playerbot rndbot change_strategy | re-roll whether bots are grinding or RPG'ing (based on AiPlayerbot.RandomBotRpgChance setting)
+``playerbot rndbot reset`` | clears acore_playerbots.playerbots_random_bots table (seems to contain events) and requires server restart after
+``playerbot rndbot stats`` | prints rndbot stats (numbers of rndbots per level, per class, etc)
+``playerbot rndbot reload`` | reloads playerbots.conf
+``playerbot rndbot update`` | triggers a "full tick" (call to RandomPlayerbotMgr::UpdateAIInternal())
+``playerbot rndbot init`` | re-rolls the rndbots (useful when you've modified settings like min/max level, the spec probabilities, etc)
+``playerbot rndbot clear`` | reset bots back to starting level (55 for Deathknight)
+``playerbot rndbot levelup`` | level up all rndbots by 1
+``playerbot rndbot refresh`` |  revives rndbots if dead, uses botAI->Reset(), rerolls gear, while keeping the same level
+``playerbot rndbot teleport`` | teleports all bots to appropriate area for level
+``playerbot rndbot revive`` | (BUGGED: will double number of rndbots) revive rndbot, refresh, and teleport (combo of "refresh" and "teleport")
+``playerbot rndbot grind`` | (BUGGED: crashes server) teleport rndbot only if needed (needs more testing)
+``playerbot rndbot change_strategy`` | re-roll whether bots are grinding or RPG'ing (based on AiPlayerbot.RandomBotRpgChance setting)
 
 
 
