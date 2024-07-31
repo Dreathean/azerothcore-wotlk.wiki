@@ -42,12 +42,6 @@ co ?
 nc ?
 ```
 
-You can issue orders and query the bot to report back at the same time:
-
-```
-co +strategy1,-strategy2,~strategy3,?
-nc +strategy1,-strategy2,~strategy3,?
-```
 
 ### Combat Strategies
 
