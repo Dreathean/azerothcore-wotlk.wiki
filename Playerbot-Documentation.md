@@ -10,7 +10,7 @@ command | action
 ``.playerbots bot remove *`` | logout all alts
 ``.playerbots bot init=rare name1,name2,name3`` | respawn @ your level w/ max talents & rare gear (random bots only)
 ``maintenance`` | enable altbot to learn all available spells and skills, supplement consumables, enchant gear, and repair. Can also be used on rndbots, but they automatically do this. Whisper for an individual bot or use /p or /r to simultaneously target multiple bots.
-``autogear`` | Automatically gear your altbot, with quality based on your .conf settings AutoGearQualityLimit and AutoGearScoreLimit. Can also be used on rndbots, but they automatically do this upon level up.
+``autogear`` | automatically gear your altbot, with quality based on your .conf settings AutoGearQualityLimit and AutoGearScoreLimit. Can also be used on rndbots, but they automatically do this upon level up.
 
 ## Behavior
 
